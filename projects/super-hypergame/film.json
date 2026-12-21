@@ -1,0 +1,16 @@
+{
+  "title": "سوپر هایپرگیم",
+  "titleEn": "n-SuperHyperGame",
+  "subtitle": "وقتی باورها تا لایه‌ی n ادامه پیدا می‌کنند",
+  "date": "2026-12-21",
+  "blurb": "تعمیم n-سطحی هایپرگیم بنت، با دو نمونه‌ی تاریخی: عملیات فورتیتود و عملیات مینسمیت. فیلمی ۱۴۶ ثانیه‌ای با روایت فارسی.",
+  "tags": ["نظریه بازی", "هایپرگیم", "سوپر هایپرگیم", "Canvas", "Python", "JavaScript"],
+  "specs": [
+    { "label": "روایت", "value": "شش اسلاید با صدای فارسی" },
+    { "label": "صدا", "value": "موسیقی با دوکینگ و افکت‌های ساخته‌شده با کد" },
+    { "label": "ابزار", "value": "Canvas 2D, Playwright, Python, FFmpeg" }
+  ],
+  "run": "python3 src/timeline.py && python3 src/audio.py && python3 src/render.py --range 0 73 out/frames",
+  "main": "src/scenes_main.js",
+  "posterAt": 12
+}
