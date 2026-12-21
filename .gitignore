@@ -1,0 +1,10 @@
+.DS_Store
+_site/
+node_modules/
+# render byproducts (rebuilt by each project's pipeline)
+projects/*/code/out/frames/
+projects/*/code/out/page.html
+projects/*/code/out/*.wav
+projects/*/code/stems/
+__pycache__/
+*.pyc
