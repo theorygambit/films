@@ -1,0 +1,16 @@
+{
+  "title": "هایپرگیم",
+  "titleEn": "Hypergame",
+  "subtitle": "وقتی بازی‌ات را اشتباه می‌بینی",
+  "date": "2026-12-20",
+  "blurb": "هر بازیکن ممکن است بازیِ متفاوتی در ذهن داشته باشد. فیلمی ۱۰۴ ثانیه‌ای، از سطح صفر تا «ارتش ارواح»ِ جنگ جهانی دوم.",
+  "tags": ["نظریه بازی", "هایپرگیم", "Canvas", "Python", "JavaScript"],
+  "specs": [
+    { "label": "روایت", "value": "پنج اسلاید با صدای فارسی" },
+    { "label": "صدا", "value": "موسیقی و افکت‌های ۱۰۰٪ ساخته‌شده با کد" },
+    { "label": "ابزار", "value": "Canvas 2D, Playwright, Python, FFmpeg" }
+  ],
+  "run": "python3 src/timeline.py && python3 src/audio.py && python3 src/render.py --range 0 101.05 out/frames",
+  "main": "src/slides_a.js",
+  "posterAt": 45
+}
