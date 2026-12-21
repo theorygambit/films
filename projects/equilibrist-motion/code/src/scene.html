@@ -1,0 +1,15 @@
+<!doctype html><html lang="fa" dir="rtl" data-theme="dark"><head><meta charset="utf-8"><title>motion</title>
+<link rel="stylesheet" href="post.css">
+<style>
+html,body{margin:0;background:#08090b}
+#stage{position:relative;width:1080px;height:1350px;overflow:hidden;background:#08090b}
+#stage>.slide{position:absolute!important;left:0;top:0;will-change:transform,opacity}
+.w{display:inline-block;will-change:transform,opacity}
+.hf{position:absolute;inset:7px;border:2px solid var(--rose-2);opacity:0;pointer-events:none}
+.pg{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border:2px solid var(--rose-2);border-radius:50%;opacity:0;pointer-events:none}
+.tbl td,.tbl--big td{position:relative}
+.prog{position:absolute;inset-inline-start:0;bottom:-1px;height:2px;background:var(--rose-2);width:0}
+.run{position:absolute}
+.dot{fill:var(--rose-2);stroke:none}
+</style></head><body><div id="stage"></div>
+<script src="cues.js"></script><script src="slides.js"></script><script src="engine.js"></script></body></html>
