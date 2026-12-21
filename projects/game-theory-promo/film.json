@@ -1,0 +1,15 @@
+{
+  "title": "تیزر نظریه بازی‌ها",
+  "titleEn": "Game Theory Promo",
+  "subtitle": "راهنمای تصویری، راست‌به‌چپ و آفلاین",
+  "date": "2026-12-21",
+  "blurb": "تیزر ۵۸ ثانیه‌ای اپ نظریه بازی‌ها. هر فریم تابعی از شماره‌ی خودش است و روی ضرب موسیقی قفل شده؛ صحنه‌ها از همان سیستم طراحی اپ ساخته شده‌اند.",
+  "tags": ["نظریه بازی", "تیزر", "Node.js", "Playwright", "JavaScript"],
+  "specs": [
+    { "label": "ریتم", "value": "۱۲۴٫۱۷ ضرب در دقیقه، قفل روی ضرب" },
+    { "label": "ابزار", "value": "Playwright, Node.js, FFmpeg" }
+  ],
+  "run": "node src/build.mjs && ./src/run.sh && ./src/mux.sh",
+  "main": "src/build.mjs",
+  "posterAt": 5
+}
