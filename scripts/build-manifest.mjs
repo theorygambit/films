@@ -31,8 +31,8 @@ const LANG = {
   ".md": "markdown", ".sh": "shell", ".bash": "shell", ".yml": "yaml", ".yaml": "yaml", ".toml": "plain",
   ".txt": "plain", ".glsl": "glsl", ".frag": "glsl", ".vert": "glsl", ".svg": "html", ".csv": "plain",
 };
-const IGNORE_DIR = new Set(["__pycache__", "node_modules", ".git", "frames", "stems", ".venv", "venv"]);
-const IGNORE_FILE = /^(\.|.*\.pyc$|Thumbs\.db$|page\.html$)/;
+const IGNORE_DIR = new Set(["__pycache__", "node_modules", ".git", "frames", "stems", ".venv", "venv", "game-theory-repo"]);
+const IGNORE_FILE = /^(\.|.*\.pyc$|Thumbs\.db$|page[\w-]*\.html$|still_.*|promo\.html$)/;
 
 const log = (...a) => console.log("•", ...a);
 const fail = (msg) => { console.error("✗", msg); process.exit(1); };

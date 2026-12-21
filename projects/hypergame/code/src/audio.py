@@ -199,7 +199,7 @@ vfx = buf[:int(TOTAL * SR)].copy()
 def load_stereo(path):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
     return np.frombuffer(raw, dtype=np.float32).reshape(-1, 2).astype(np.float64)
-m = load_stereo(f"{ROOT}/audio/music_src.mp3"); L = int(52.0 * SR); xf = len(m) - L
+m = load_stereo(f"{ROOT}/audio/music.mp3"); L = int(52.0 * SR); xf = len(m) - L
 mus = np.zeros((L + len(m) + SR, 2)); mus[:len(m)] += m
 th = np.linspace(0, np.pi / 2, xf); mus[L:L + xf] = m[L:L + xf] * np.cos(th)[:, None] + m[:xf] * np.sin(th)[:, None]
 mus[L + xf:L + len(m)] = m[xf:]

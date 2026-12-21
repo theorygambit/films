@@ -8,7 +8,7 @@ Pipeline (run from this folder):
     ffmpeg -framerate 30 -i out/frames/f%05d.jpg -i out/final_audio.wav ...
 
 Visuals and VFX are both keyed to the same named anchors in `out/timeline.json` (`src/texts.py` defines them).
-To change a narration file: replace `vo_in/slideN.mp3` and re-run the three steps.
+To change a narration file: replace `narration/slide-0N.mp3` and re-run the three steps.
 
 Fonts are not stored here. They live once for every project in `<repo>/assets/fonts`
 (`render.py` finds them through `../../../assets/fonts`, or set `FONTS_DIR`).

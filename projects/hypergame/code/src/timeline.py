@@ -17,7 +17,7 @@ def norm(w):
 def main():
     voice = []; tl = {"slides": [], "anchors": {}, "highlights": []}; cur = INTRO; report = []
     for s in SLIDES:
-        x = A.load(f"{ROOT}/vo_in/{s['id'][1]}.mp3".replace("/s", "/slide") if False else f"{ROOT}/vo_in/slide{s['id'][1]}.mp3")
+        x = A.load(f"{ROOT}/narration/slide-0{s['id'][1]}.mp3")
         wts = [sum(A.weight(w) for w in q.split()) for q in s["sent"]]
         segs = A.segments(x, len(s["sent"]), wts)
         a0, a1 = segs[0][0], segs[-1][1]
